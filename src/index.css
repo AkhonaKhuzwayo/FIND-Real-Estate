@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-art-bg: #F4F1EE;
+  --color-art-ink: #1A1A1A;
+  --color-art-accent: #C5A059;
+  --color-art-line: rgba(26, 26, 26, 0.12);
+  --color-art-muted: rgba(26, 26, 26, 0.65);
+  
+  --font-serif: "Georgia", "Times New Roman", serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom fade scroll effects or aesthetics in Artistic Flair styling */
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-art-bg);
+  color: var(--color-art-ink);
+}
+
+body {
+  background-color: var(--color-art-bg);
+  color: var(--color-art-ink);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F4F1EE;
+  border-left: 1px solid rgba(26, 26, 26, 0.08);
+}
+::-webkit-scrollbar-thumb {
+  background: #C5A059;
+  border-radius: 4px;
+  border: 2px solid #F4F1EE;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B08C46;
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "FIND Real Estate",
+  "description": "A premium luxury real estate platform featuring curated listings, architectural showcases, and an intelligent AI Concierge for personalized guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
